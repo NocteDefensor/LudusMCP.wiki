@@ -4,91 +4,91 @@ This section documents each tool available in the Ludus MCP Server. Tools are or
 
 ## Range Configuration Tools
 
-### [write_range_config](tools/write_range_config.md)
+### [write_range_config](write_range_config.md)
 Create and save range configuration files from YAML content.
 
-### [read_range_config](tools/read_range_config.md)
+### [read_range_config](read_range_config.md)
 Read configuration files from local filesystem or remote URLs.
 
-### [validate_range_config](tools/validate_range_config.md)
+### [validate_range_config](validate_range_config.md)
 Validate range configurations against official Ludus schemas.
 
-### [list_range_configs](tools/list_range_configs.md)
+### [list_range_configs](list_range_configs.md)
 List and analyze available configuration templates.
 
 ## Range Operations
 
-### [set_range_config](tools/set_range_config.md)
+### [set_range_config](set_range_config.md)
 Apply a configuration to Ludus server for deployment.
 
-### [get_range_config](tools/get_range_config.md)
+### [get_range_config](get_range_config.md)
 Retrieve current configuration from Ludus server.
 
-### [deploy_range](tools/deploy_range.md)
+### [deploy_range](deploy_range.md)
 Deploy configured ranges to Ludus infrastructure.
 
-### [destroy_range](tools/destroy_range.md)
+### [destroy_range](destroy_range.md)
 Remove deployed ranges and clean up resources.
 
-### [get_range_status](tools/get_range_status.md)
+### [get_range_status](get_range_status.md)
 Check deployment status and health of ranges.
 
 ## User Management
 
-### [list_user_ranges](tools/list_user_ranges.md)
+### [list_user_ranges](list_user_ranges.md)
 List ranges for specific users or all users.
 
-### [get_user_ranges](tools/get_user_ranges.md)
+### [get_user_ranges](get_user_ranges.md)
 Get detailed information about user ranges.
 
-### [list_users](tools/list_users.md)
+### [list_users](list_users.md)
 List all users on the Ludus server.
 
 ## Schema and Documentation
 
-### [ludus_read_role_collection_schema](tools/ludus_read_role_collection_schema.md)
+### [ludus_read_role_collection_schema](ludus_read_role_collection_schema.md)
 Read role and collection schemas for configuration building.
 
-### [ludus_list_role_collection_schemas](tools/ludus_list_role_collection_schemas.md)
+### [ludus_list_role_collection_schemas](ludus_list_role_collection_schemas.md)
 List available schema files and their metadata.
 
-### [ludus_roles_docs_read](tools/ludus_roles_docs_read.md)
+### [ludus_roles_docs_read](ludus_roles_docs_read.md)
 Access documentation for Ludus roles and collections.
 
-### [ludus_networking_docs_read](tools/ludus_networking_docs_read.md)
+### [ludus_networking_docs_read](ludus_networking_docs_read.md)
 Read networking configuration documentation.
 
-### [ludus_environment_guides_search](tools/ludus_environment_guides_search.md)
+### [ludus_environment_guides_search](ludus_environment_guides_search.md)
 Search environment-specific setup guides.
 
 ## System Tools
 
-### [ludus_cli_execute](tools/ludus_cli_execute.md)
+### [ludus_cli_execute](ludus_cli_execute.md)
 Execute raw Ludus CLI commands with safety checks.
 
-### [ludus_help](tools/ludus_help.md)
+### [ludus_help](ludus_help.md)
 Get help information for Ludus CLI commands.
 
-### [ludus_power](tools/ludus_power.md)
+### [ludus_power](ludus_power.md)
 Manage VM power states (start, stop, reboot).
 
-### [ludus_range_planner](tools/ludus_range_planner.md)
+### [ludus_range_planner](ludus_range_planner.md)
 Get intelligent planning assistance for range creation.
 
 ## Credential Management
 
-### [get_credential_from_user](tools/get_credential_from_user.md)
+### [get_credential_from_user](get_credential_from_user.md)
 Retrieve stored credentials from system keyring.
 
-### [insert_creds_range_config](tools/insert_creds_range_config.md)
+### [insert_creds_range_config](insert_creds_range_config.md)
 Insert credentials into range configurations.
 
 ## Testing and Validation
 
-### [ludus_range_config_check_against_plan](tools/ludus_range_config_check_against_plan.md)
+### [ludus_range_config_check_against_plan](ludus_range_config_check_against_plan.md)
 Validate configurations against planning requirements.
 
-### [ludus_read_range_config_schema](tools/ludus_read_range_config_schema.md)
+### [ludus_read_range_config_schema](ludus_read_range_config_schema.md)
 Read the official range configuration schema.
 
 ## Tool Categories
