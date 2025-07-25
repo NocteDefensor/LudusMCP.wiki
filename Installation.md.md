@@ -2,7 +2,7 @@
 
 ## Important Note
 
-The MCP server is **NOT** installed on the Ludus server. It is installed on a device with an MCP client (like Claude Desktop) that has access to the Ludus server.
+The MCP server is **NOT** installed on the Ludus server. It is installed on a device with an MCP client (like Claude Desktop) that has network access to the Ludus server.
 
 ## Requirements
 
