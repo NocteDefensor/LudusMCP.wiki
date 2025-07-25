@@ -49,12 +49,24 @@ Deploy my range for user TestUser
 ## How to Use Prompts
 
 ### Start a Prompt
-Just describe what you want to do in natural language. The AI will detect when a prompt is appropriate and suggest using it.
 
-**Examples:**
-- "I need to create a lab with Active Directory and some Windows machines"
-- "Deploy the range configuration I just created"
-- "Help me plan a range for SCCM testing"
+#### For Claude Desktop
+1. Press the + symbol near the chat input field
+
+<img width="1026" height="140" alt="image" src="https://github.com/user-attachments/assets/c6ea57c6-c596-49d9-89af-0a03ab2743a3" />
+
+2.Select "Add from Ludus"
+
+<img width="438" height="228" alt="image" src="https://github.com/user-attachments/assets/b92ce20e-1717-4c55-8c7b-4c72d8e0c599" />
+
+3. Select the appropriate prompt
+
+<img width="438" height="90" alt="image" src="https://github.com/user-attachments/assets/ac50b622-ebc3-4524-8bf6-05798f24b486" />
+
+4. Fill in prompt fields with appropriate data
+
+<img width="696" height="602" alt="image" src="https://github.com/user-attachments/assets/a36f0638-9d66-4688-8184-7b2c42f45d3b" />
+
 
 ### Follow the Steps
 Prompts guide you through each step:
