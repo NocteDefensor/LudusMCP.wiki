@@ -260,7 +260,7 @@ After installation and first run, the server creates:
 This is designed for lab use only. Security is limited but includes:
 - Attempts to limit OS command injection and path traversal
 - Credentials handled via OS credential manager
-- External service credentials use placeholder format
+- External service credentials use placeholder format (IF the LLM obeys prompts. For non-range specific creds, user should require use of the `get_credential_from_user` and the `insert_creds_range_config` tool to securely store credentials and not pass them to LLM.
 - Destructive operations require explicit confirmation
 
 ## Getting Help
