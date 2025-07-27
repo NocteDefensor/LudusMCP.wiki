@@ -61,10 +61,10 @@ The LLM examines templates to understand:
 Place custom templates in the range-config-templates directory:
 ```
 ~/.ludus-mcp/range-config-templates/
-├── base-configs/           # Official templates (auto-updated)
-├── company-templates/      # Your organization's templates
-├── personal/              # Individual custom templates
-└── projects/              # Project-specific templates
+├── base-configs/           # Official templates (auto-updated and created by the MCP server upon start.)
+├── company-templates/      # Your organization's templates or whatever you'd like to create the folder as.
+├── personal/              # Individual custom templates or whatever you'd like to create the folder as.
+└── projects/              # Project-specific templates or whatever you'd like to create the folder as.
 ```
 
 ### Naming Conventions
