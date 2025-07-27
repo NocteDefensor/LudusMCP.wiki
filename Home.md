@@ -48,6 +48,12 @@ Setup instructions, dependencies, and Claude Desktop configuration.
 ### [Using Prompts](Using-Prompts.md)
 How to use structured workflows for range creation and management.
 
+### [Range Config Files](range-configs.md)
+How to use range config templates and build new range configs
+
+### [Role and Collection Schema files](role-collection-variables.md)
+How to use role/collection Schema files to build range configs with accurate variables. 
+
 ### [Individual Tools](Individual-Tools.md)
 Reference for all available tools and their usage.
 
