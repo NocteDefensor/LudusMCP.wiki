@@ -32,11 +32,10 @@ If installation fails, ensure you have proper build tools for your platform.
 
 ## Installation Methods
 
-### From NPM (Future - Not Available Yet)
-**NOTE**: This method is not yet available. The package has not been pushed to NPM. Use the source installation method below.
+### From NPM
 
 ```bash
-npm install -g ludus-mcp
+npm install -g ludus-mcp@latest
 ludus-mcp --setup-keyring
 ```
 
