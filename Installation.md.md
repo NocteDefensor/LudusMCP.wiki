@@ -128,7 +128,6 @@ Find your Claude Desktop configuration file:
 - **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
 - **Linux**: `~/.config/Claude/claude_desktop_config.json`
 
-**For Future NPM Installation** (when available):
 ```json
 {
   "mcpServers": {
@@ -136,11 +135,11 @@ Find your Claude Desktop configuration file:
       "command": "ludus-mcp"
     }
   },
-  "isUsingBuiltInNodeForMcp": false
+  "isUsingBuiltInNodeForMcp": true
 }
 ```
 
-**For Source Installation** (current method):
+**For Source Installation**
 ```json
 {
   "mcpServers": {
