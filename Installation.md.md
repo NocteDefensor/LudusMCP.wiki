@@ -99,15 +99,14 @@ npx ludus-mcp --renew-keyring
 
 ### Connection Methods Explained
 
-**WireGuard VPN (Recommended)**
+**WireGuard VPN**
 - Direct connection to Ludus server for non-admin functions via VPN tunnel
 - Requires WireGuard client and configuration file
 - Must be manually started before using MCP client
-- Better performance and reliability
 
 **SSH Tunnel**
 - Port forwarding through SSH connection
-- Fallback option when WireGuard unavailable
+- Fallback option when WireGuard unavailable or can be used as standalone
 - Automatically managed by MCP server
 - SSH tunnel will always be used for admin API operations
 
@@ -122,6 +121,9 @@ This is a one-time setup process:
 4. **Daily Usage** - Start MCP client, server auto-connects
 
 ### Claude Desktop Configuration
+
+#### MCP Connection docs for Claude Desktop
+- I highly recommend you read this first. https://modelcontextprotocol.io/quickstart/user
 
 Find your Claude Desktop configuration file:
 - **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
