@@ -213,7 +213,7 @@ You can add your own role schemas:
 
 **Organization strategies:**
 - Group configurations by project or purpose
-- Use descriptive names: `red-team-exercise-2024.yml`
+- Use descriptive names: `sccm-with-adcs-single-domain.yaml`
 - Document custom configurations with comments
 
 **Development workflow:**
